@@ -3,6 +3,24 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 0.8.53 — 2026-11-02
+
+Diese Version fasst alle internen Versionen seit 0.8.32 zusammen (0.8.33 bis 0.8.53).
+
+- **COOP-Lobby im Hauptmenü:** Mit **COOP starten** öffnet der Host eine Steam-Freunde-Lobby und lädt per Steam-Overlay ein. Die Lobby zeigt Mitspieler mit Avatar und Mod-Version, jeder Gast klickt **Bereit**, und erst dann lädt der Host über **Spielstand laden** den Spielstand. Unten rechts im Spiel zeigt ein kleiner Hinweis, wer mitspielt; im Hauptmenü steht die installierte Mod-Version. **F9** aus dem laufenden Spiel geht weiterhin.
+- **Sitzungsregeln in der Lobby:** Der Host schaltet zusätzliche Wachen-Typen (Polizei, SWAT, Feuerwehr, Rettung) kostenlos frei und stellt **Basen teilen** ein. Die Änderungen wirken sofort, ohne Neustart.
+- **Host weg:** Verlässt der Host die Sitzung, kann der Gast **Weiterspielen** (lokal allein) oder **Zurück ins Hauptmenü** wählen.
+- **„Was ist neu“ im Spiel:** Ein Knopf im Hauptmenü zeigt die Neuerungen der installierten Version direkt im Spiel. Der Knopf im Update-Hinweis funktioniert jetzt auch unter Proton (Steam-Overlay, sonst Browser).
+- **Neu: Alarmierungsmenü (F8):** Einen laufenden Einsatz auswählen und ein **Stichwort** (z. B. „Brand klein“, „Verkehrsunfall“) anklicken: Die Mod schickt passende Fahrzeuge aus deinen **eigenen Wachen**, die nächstgelegene Wache zuerst (Luftlinie, wie im Spiel). Das Ergebnis nennt die Wache je Fahrzeuggruppe, z. B. „Alarmiert: 2 von 2 — 1× Löschfahrzeug (Wache Nord), 1× RTW (Wache Süd)“, und was fehlt. Stichworte lassen sich im Menü anlegen und ändern. Eingehende Anrufe nehmen wie im Einzelspieler die Disponenten im Spiel an.
+- **Neu: Statusbrett deiner Wachen (F8):** Je eigene Wache siehst du, wie viele Fahrzeuge einsatzbereit sind, und jedes Fahrzeug mit Status-Ziffer, Text und Farbe: 1 frei unterwegs oder Rückfahrt, 2 einsatzbereit auf der Wache, 3 alarmiert oder auf Anfahrt, 4 am Einsatzort, 6 nicht einsatzbereit (Pause, Tanken, Waschen, Streife), 7 Transport ins Krankenhaus oder Gefängnis. Dazu Besatzung und die Hinweise „Pause“ oder „beschädigt“.
+- **Fahrzeuge beim Gast fahren zuverlässig los:** Drückte der Gast „Bereit“, während seine Karte noch lud, bewegte sich bei ihm danach kein Fahrzeug mehr. Behoben.
+- **Keine hängenden Einsätze mehr durch die Besatzung:** Ein umgesetzter Mitarbeiter steigt beim Mitspieler auch wirklich um, und alarmierte Fahrzeuge bleiben nicht mehr in der Wache stehen.
+- **Einsätze beim Gast:** Neue Einsätze zeigen beim Gast sofort Titel und Aufgaben (statt einer leeren Anzeige), und Aufgaben vor Ort sind sichtbar.
+- **Gefängnis und Krankenhaus:** Fahrzeuge mit Festgenommenen oder Patienten fahren auf beiden Seiten zum richtigen Ziel und danach wieder heim.
+- **Bauen:** Mehrstöckige Gebäude und das Abreißen von Einrichtungsgegenständen kommen beim Mitspieler richtig an; Bauen auf der Basis des Mitspielers ruckelt nicht mehr.
+- **Beta — bekannte Probleme (in Arbeit):** **Rutschstangen** können im Mehrspieler vorerst nicht gebaut werden (für beide Spieler, mit Hinweis; Treppen und das Abreißen bestehender Stangen gehen); gleichzeitiges Bauen auf **dieselbe Stelle** kollidiert (das Geld wird automatisch erstattet); Basis **verkleinern** ist im Mehrspieler gesperrt.
+- Benötigt das aktuelle Spiel-Update (**Game-Build 25930144**). Protokoll-Version 10 — **beide Spieler müssen dieselbe Mod-Version (0.8.53) verwenden.**
+
 ## 0.8.32 — 2026-10-26
 
 Diese Version fasst die internen 0.8.31 und 0.8.32 zusammen (0.8.32 ist der Versions-Bump für den Update-Test). Die 0.8.30-Fixes sind weiterhin enthalten.
