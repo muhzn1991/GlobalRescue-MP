@@ -3,6 +3,12 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 0.8.54 — 2026-11-03
+
+- **Statusbrett nach Status sortiert (F8):** Das Statusbrett ordnet deine Fahrzeuge jetzt nach Status statt nach Wache: 2 Einsatzbereit auf Wache, 3 Alarmiert / Anfahrt, 4 Am Einsatzort, 1 Frei / Rückfahrt, 7 Transport, 6 Nicht einsatzbereit. Jede Gruppe zeigt ihre Anzahl, und ein Fahrzeug wandert bei einem Statuswechsel von selbst in die passende Gruppe. Jede Zeile nennt weiter die Wache des Fahrzeugs, oben steht je eigener Wache eine Zeile wie „Wache Nord 3/5 einsatzbereit“. Die Besatzungsstärke wird nicht mehr angezeigt.
+- **Fahrzeuge auf der Rückfahrt alarmierbar (F8):** Ein Stichwort-Alarm kann jetzt auch eigene Fahrzeuge schicken, die frei unterwegs sind oder zur Wache zurückfahren (Status 1). Fahrzeuge auf der Wache gehen immer zuerst; reichen sie nicht, kommt das nächste Fahrzeug auf der Rückfahrt dran, gemessen ab der Stelle, an der es gerade ist. Fahrzeuge mit Pause nötig oder mit Patient oder Festgenommenem an Bord werden nie geschickt. Im Ergebnis sind sie markiert, z. B. „1× Löschfahrzeug (Wache Nord, unterwegs)“.
+- Benötigt das aktuelle Spiel-Update (**Game-Build 25930144**). Protokoll-Version 10 — **beide Spieler müssen dieselbe Mod-Version (0.8.54) verwenden.**
+
 ## 0.8.53 — 2026-11-02
 
 Diese Version fasst alle internen Versionen seit 0.8.32 zusammen (0.8.33 bis 0.8.53).
