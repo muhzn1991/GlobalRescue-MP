@@ -3,6 +3,16 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 0.8.57 — 2026-12-01
+
+Diese Version fasst die internen Versionen seit 0.8.54 zusammen (0.8.55 bis 0.8.57).
+
+- **Englische Mod-Texte:** Die Texte der Mod folgen jetzt der Spielsprache: Deutsch, wenn das Spiel auf Deutsch steht, sonst Englisch. Das gilt für das Alarmierungsmenü (F8) mit Statusbrett, Alarmergebnis und Stichwort-Editor, für die COOP-Lobby mit den Sitzungsregeln, die Abfrage, wenn der Host gegangen ist, den Update-Hinweis und die Spieleranzeige. Auch „Was ist neu“ zeigt die Änderungen dann auf Englisch; ältere Versionen ohne englischen Text erscheinen auf Deutsch mit dem Hinweis „(German only)“. Gespeicherte Stichworte behalten ihre Namen, nur eine neu angelegte Stichwortliste bekommt englische Namen.
+- **Neues Design für das Alarmierungsmenü (F8):** Das Fenster sieht jetzt aus wie eine Leitstellen-Software, dunkel und mit drei Reitern: **Alarmierung**, **Statusbrett** und **Stichworte**. Das X oben rechts schließt es wie F8. Die laufenden Einsätze stehen als scrollende Tabelle mit der Zeit, seit der sie in deiner Liste stehen, und einem Farbbalken für das Alter (blau unter 2 Minuten, gelb unter 10, danach rot). **Verfügbar** zeigt deine Fahrzeuge, die losfahren könnten, in den Spalten Polizei, Feuerwehr, Rettung und SEK; Fahrzeuge auf der Rückfahrt sind mit „(unterwegs)“ markiert. Im Stichwort-Editor sind die Fahrzeugtypen nach Abteilung gruppiert.
+- **Geändert — so wird alarmiert:** Ein Klick auf ein Stichwort wählt es jetzt nur aus. Alarmiert wird mit dem großen Button **„Alarmieren: <Stichwort>“**, sobald ein Einsatz und ein Stichwort gewählt sind. Die Alarmierung selbst ist unverändert.
+- **Fenster verschiebbar, keine Klicks ins Spiel:** Das F8-Fenster lässt sich an der Titelleiste verschieben, bleibt immer ganz auf dem Bildschirm und behält seine Position bis zum Ende der Sitzung. Klicks und das Mausrad im Fenster erreichen die Karte dahinter nicht mehr; wie bei den Fenstern des Spiels pausiert dabei auch die Kamerasteuerung per Tastatur, solange die Maus über dem Fenster steht.
+- Benötigt das aktuelle Spiel-Update (**Game-Build 25930144**). Protokoll-Version 10 — **beide Spieler müssen dieselbe Mod-Version (0.8.57) verwenden.**
+
 ## 0.8.54 — 2026-11-03
 
 - **Statusbrett nach Status sortiert (F8):** Das Statusbrett ordnet deine Fahrzeuge jetzt nach Status statt nach Wache: 2 Einsatzbereit auf Wache, 3 Alarmiert / Anfahrt, 4 Am Einsatzort, 1 Frei / Rückfahrt, 7 Transport, 6 Nicht einsatzbereit. Jede Gruppe zeigt ihre Anzahl, und ein Fahrzeug wandert bei einem Statuswechsel von selbst in die passende Gruppe. Jede Zeile nennt weiter die Wache des Fahrzeugs, oben steht je eigener Wache eine Zeile wie „Wache Nord 3/5 einsatzbereit“. Die Besatzungsstärke wird nicht mehr angezeigt.
