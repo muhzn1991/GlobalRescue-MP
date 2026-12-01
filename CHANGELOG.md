@@ -14,6 +14,17 @@ Neueste Version zuerst.
 - **„Meine Mods wiederherstellen“:** GR-MP merkt sich genau die Mods, die es für den Koop abonniert hat, nie die, die du schon hattest. Zurück im Hauptmenü bietet es an, diese wieder zu deabonnieren; jede Mod lässt sich einzeln abwählen.
 - Benötigt das aktuelle Spiel-Update (**Game-Build 25930144**). Protokoll-Version 10 — **beide Spieler müssen dieselbe Mod-Version (1.0.0) verwenden.**
 
+### English
+
+**First full version.** This release collects the internal versions since 0.8.57 (0.9.0 to 1.0.0). Its core is the **mod check in the COOP lobby**.
+
+- **Mod check in the lobby:** The COOP lobby compares the GR-MP version and the subscribed Steam Workshop mods of host and guest. Under each player you see whether everything matches; the differences are listed by their Workshop names in a scrollable list, one mod per row. Other BepInEx plugins are not compared.
+- **Start blocked on differences:** If the mods differ, the start is blocked until everything matches. The host can still start with **"Load anyway"**, which applies only to exactly the difference shown.
+- **Subscribe to the host's mods, match GR-MP:** If you lack mods of the host, **"Subscribe missing mods"** subscribes to exactly these mods, only after you confirm. If the host runs the latest published GR-MP and you run an older one, you can update right from the lobby with the built-in updater. Nothing is ever subscribed or unsubscribed without your confirmation.
+- **Restart with a button:** After subscribing, after removing mods and after a GR-MP update the game must be restarted; until then the start is locked and the guest cannot report ready. On **Windows**, **"Restart game now"** starts the game again through Steam. Under **Linux/Proton** the button is **"Quit game"**: it quits the game, and you start GR again yourself. As a guest you then return to the same lobby automatically (under Proton if you start GR again within 15 minutes); as the host, open the lobby again and invite again. A note under the button says exactly what to do and is fully readable.
+- **"Restore my mods":** GR-MP remembers exactly the Workshop mods it subscribed for the co-op, never the ones you already had. Back in the main menu it offers to unsubscribe them again; you can untick every single mod to keep it.
+- Requires the current game update (**game build 25930144**). Protocol version 10 — **both players must run the same mod version (1.0.0).**
+
 ## 0.8.57 — 2026-12-01
 
 Diese Version fasst die internen Versionen seit 0.8.54 zusammen (0.8.55 bis 0.8.57).
