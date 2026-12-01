@@ -3,6 +3,17 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 1.0.0 — 2026-12-01
+
+**Erste Vollversion.** Diese Version fasst die internen Versionen seit 0.8.57 zusammen (0.9.0 bis 1.0.0). Kern ist der **Mod-Abgleich in der COOP-Lobby**.
+
+- **Mod-Abgleich in der Lobby:** Die COOP-Lobby vergleicht die GR-MP-Version und die abonnierten Steam-Workshop-Mods von Host und Gast. Unter jedem Spieler steht, ob alles passt; Unterschiede stehen mit ihren Workshop-Namen in einer scrollbaren Liste, eine Mod pro Zeile. Andere BepInEx-Plugins werden nicht verglichen.
+- **Start gesperrt bei Unterschieden:** Weichen die Mods ab, ist der Start gesperrt, bis alles passt. Der Host kann mit **„Trotzdem laden“** bewusst trotzdem starten; das gilt nur für genau den angezeigten Unterschied.
+- **Mods des Hosts abonnieren, GR-MP angleichen:** Fehlen dem Gast Mods des Hosts, abonniert **„Fehlende Mods abonnieren“** genau diese Mods, erst nach deiner Bestätigung. Hat der Host die neueste veröffentlichte GR-MP-Version und du eine ältere, aktualisierst du direkt aus der Lobby mit dem eingebauten Updater. Nichts wird ohne deine Bestätigung abonniert oder deabonniert.
+- **Neustart-Pflicht mit Knopf:** Nach jedem Abonnieren, Deabonnieren und GR-MP-Update muss das Spiel neu starten; bis dahin ist der Start gesperrt und der Gast kann sich nicht bereit melden. Unter **Windows** startet **„Spiel jetzt neu starten“** das Spiel über Steam neu. Unter **Linux/Proton** heißt der Knopf **„Spiel beenden“**: Er beendet das Spiel, danach startest du GR selbst. Als Gast kommst du danach automatisch zurück in dieselbe Lobby (unter Proton, wenn du GR innerhalb von 15 Minuten startest); als Host öffnest du die Lobby neu und lädst erneut ein. Der Hinweis dazu steht vollständig lesbar unter dem Knopf.
+- **„Meine Mods wiederherstellen“:** GR-MP merkt sich genau die Mods, die es für den Koop abonniert hat, nie die, die du schon hattest. Zurück im Hauptmenü bietet es an, diese wieder zu deabonnieren; jede Mod lässt sich einzeln abwählen.
+- Benötigt das aktuelle Spiel-Update (**Game-Build 25930144**). Protokoll-Version 10 — **beide Spieler müssen dieselbe Mod-Version (1.0.0) verwenden.**
+
 ## 0.8.57 — 2026-12-01
 
 Diese Version fasst die internen Versionen seit 0.8.54 zusammen (0.8.55 bis 0.8.57).
