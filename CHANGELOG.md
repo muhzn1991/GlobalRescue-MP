@@ -3,6 +3,34 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 1.1.6 — 2026-12-11
+
+Diese Version fasst die internen Versionen seit 1.0.0 zusammen (1.0.1 bis 1.1.6). Sie ist an **Content Update 4** des Spiels angepasst.
+
+- **Content Update 4:** GR-MP läuft auf dem aktuellen Spiel-Build **27228721** (Content Update 4). Die interne Spielversion hat sich mit dem Update mehrfach geändert; Fahrzeugkauf, Einsatzanzeige und Sprachansage beim Gast, Forschung und die Build-Prüfung der Lobby sind angepasst. **GR-MP 1.0.0 und älter funktionieren auf Content Update 4 nicht mehr.**
+- **Mit Sonderrechten fahren:** In den Fahrzeug-Aktionen (neben Waschen, Tanken und Schneeketten) gibt es den neuen Knopf **„Mit Sonderrechten fahren“**. Er schaltet für die gewählten fahrenden Fahrzeuge Blaulicht und Martinshorn mit den Sonderrechten des Spiels ein: das Fahrzeug fährt schneller zu seinem aktuellen Ziel, der Verkehr weicht aus. Am Ziel endet das automatisch; **„Sonderrechte aus“** schaltet vorher ab. Im Koop wirkt der Knopf nur auf eigene Fahrzeuge (der Host darf alle); der andere Spieler sieht und hört Blaulicht und Martinshorn. Auch im Einzelspieler verfügbar.
+- **Alarmierung „Nächstes zuerst“:** Das Alarmierungsmenü (F8) schickt das nächste freie Fahrzeug, egal ob es in der Wache steht oder frei unterwegs ist; bei gleicher Entfernung geht das Wachenfahrzeug vor. Auch Fahrzeuge, die per „zu Ort schicken“ an einem Standort warten, sind alarmierbar. Die Ergebniszeile zeigt die Entfernung, z. B. „1× Löschfahrzeug (FW Nord, 3,8 km)“.
+- **Skins und Schneeketten im Koop:** Lackiert ein Spieler ein Fahrzeug um, sieht der andere den neuen Skin. Gekaufte Schneeketten hat das Fahrzeug auch beim anderen Spieler; kauft der Gast Ketten, zieht der Host 800 je Fahrzeug vom gemeinsamen Geld ab.
+- **Wetter im Koop:** Nur der Host wählt Klima und Extremwetter; der Gast übernimmt dieselben Werte und sieht dazu kurz einen Hinweis.
+- **Showroom ohne Pause:** Der Fahrzeug-Showroom pausiert das Koop-Spiel nicht mehr (im Einzelspieler unverändert).
+- **Schnittstelle für Zusatz-Mods:** Die Mod bringt eine dritte Datei mit, `GrMp.Extensions.dll`. Darüber können andere Mods im Koop eigene Daten zwischen Host und Gast austauschen. Jede angemeldete Zusatz-Mod steht mit ihrer Version in der Mod-Liste der Lobby; haben Host und Gast unterschiedliche Zusatz-Mods oder Versionen, ist der Start gesperrt (ohne „Trotzdem laden“). Ohne Zusatz-Mod ändert sich nichts.
+- **Fehlerbehebungen:** Im **Einzelspieler** mit installierter Mod werden Einsätze wieder abgearbeitet (die Mod hatte die Einsatz-Simulation angehalten). Vom Gast gekaufte Fahrzeuge, die beim Gast unter der Karte hängen blieben, setzt die Mod nach 10 Sekunden auf einen freien Stellplatz der Basis. Entlassungen erzeugen beim anderen Spieler keine Kündigungs-Meldung mehr.
+- Benötigt **Content Update 4 (Game-Build 27228721)**. Protokoll-Version 11 — **nicht mit 1.0.0 spielbar; beide Spieler sollten dieselbe Mod-Version (1.1.6) verwenden.** Spielstände und Einstellungen bleiben erhalten.
+
+### English
+
+This release collects the internal versions since 1.0.0 (1.0.1 to 1.1.6). It is adapted to the game's **Content Update 4**.
+
+- **Content Update 4:** GR-MP runs on the current game build **27228721** (Content Update 4). The game's internals changed several times with this update; vehicle purchase, the guest's mission list and voice announcement, research and the lobby build check are adapted. **GR-MP 1.0.0 and older no longer work on Content Update 4.**
+- **Drive with special rights:** The vehicle actions (next to wash, refuel and snow chains) have a new button **"Drive with special rights"**. It turns on blue lights and siren with the game's special rights for the selected moving vehicles: the vehicle drives faster to its current target and traffic gives way. It ends automatically at the target; **"Special rights off"** turns it off earlier. In co-op the button only acts on your own vehicles (the host may use all); the other player sees and hears lights and siren. Also available in single player.
+- **Alarm "nearest first":** The alarm menu (F8) sends the nearest free vehicle, whether it stands at its station or drives free; on a tie the station vehicle goes first. Vehicles waiting at a spot after "send to location" can be alarmed too. The result line shows the distance, e.g. "1× fire engine (FW Nord, 3.8 km)".
+- **Skins and snow chains in co-op:** If a player repaints a vehicle, the other player sees the new skin. Snow chains bought for a vehicle are on it for the other player too; if the guest buys chains, the host deducts 800 per vehicle from the shared money.
+- **Weather in co-op:** Only the host picks climate and extreme weather; the guest takes over the same values and sees a short note.
+- **Showroom without pause:** The vehicle showroom no longer pauses the co-op game (single player unchanged).
+- **Interface for add-on mods:** The mod ships a third file, `GrMp.Extensions.dll`. Through it other mods can exchange their own data between host and guest in co-op. Every registered add-on mod is listed with its version in the lobby mod list; if host and guest have different add-on mods or versions, the start is blocked (no "Load anyway"). Without add-on mods nothing changes.
+- **Fixes:** In **single player** with the mod installed, missions are processed again (the mod had paused the mission simulation). Vehicles bought by the guest that got stuck under the map on the guest's side are moved to a free parking spot of the base after 10 seconds. Dismissals no longer show a resignation message on the other player's side.
+- Requires **Content Update 4 (game build 27228721)**. Protocol version 11 — **not playable with 1.0.0; both players should run the same mod version (1.1.6).** Saves and settings are kept.
+
 ## 1.0.0 — 2026-12-01
 
 **Erste Vollversion.** Diese Version fasst die internen Versionen seit 0.8.57 zusammen (0.9.0 bis 1.0.0). Kern ist der **Mod-Abgleich in der COOP-Lobby**.
