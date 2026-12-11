@@ -3,6 +3,22 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 1.1.7 — 2026-12-11
+
+- **Gleiche Einsätze bei Host und Gast:** Der Gast würfelt keine eigenen Zusatzaufgaben (z. B. „Feuer löschen“) und keine eigenen 2x/3x-Multiplikatoren mehr; er übernimmt beides vom Host. Aufgaben und Verletztenzahl sind damit auf beiden Seiten gleich.
+- **Zug- und Buseinsätze:** Der entgleiste Zug bzw. Bus steht jetzt auch beim Gast und wird mit dem Einsatz wieder freigegeben.
+- **Helfer-Mods:** Kehrt ein Helfer des Gasts ein zweites Mal heim, kommt das jetzt auch beim Host an.
+- **Spiel-Build 27264375:** Die Mod ist an den Patch vom 10.12.2026 (Content Update 4) angepasst; der Build-Hinweis im Log entfällt auf diesem Build.
+- Protokoll-Version 11, **beide Spieler sollten dieselbe Mod-Version (1.1.7) verwenden.** Spielstände und Einstellungen bleiben erhalten.
+
+### English
+
+- **Same missions for host and guest:** The guest no longer rolls its own extra tasks (such as an added fire to put out) or its own 2x/3x multipliers; it takes both from the host. Tasks and patient counts now match on both sides.
+- **Train and bus missions:** The derailed train or bus now also stands on the guest's side and is released when the mission ends.
+- **Helper mods:** When a guest's helper goes home a second time, the host now sees that too.
+- **Game build 27264375:** The mod is adapted to the patch of 2026-12-10 (Content Update 4); the build note in the log is gone on this build.
+- Protocol version 11, **both players should run the same mod version (1.1.7).** Saves and settings are kept.
+
 ## 1.1.6 — 2026-12-11
 
 Diese Version fasst die internen Versionen seit 1.0.0 zusammen (1.0.1 bis 1.1.6). Sie ist an **Content Update 4** des Spiels angepasst.

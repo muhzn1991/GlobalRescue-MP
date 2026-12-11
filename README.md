@@ -14,7 +14,7 @@ Koop-Multiplayer-Mod für **Global Rescue**. Zwei Spieler spielen gemeinsam in e
 
 **Beide Spieler müssen exakt dieselbe Mod-Version verwenden.** Unterschiedliche Versionen können sich nicht verbinden.
 
-**Kompatibilität:** aktuelles Spiel-Update (Content Update 4), **Game-Build 27228721** → Mod **v1.1.6**. Die ältere **v1.0.0** war für den Build 25930144 vor Content Update 4 und funktioniert seit Content Update 4 **nicht mehr**; **v0.8.5** (Build 24991330) ist ebenfalls veraltet (deprecated). Immer die neueste Version aus den [Releases](https://github.com/muhzn1991/GlobalRescue-MP/releases) verwenden.
+**Kompatibilität:** aktuelles Spiel-Update (Content Update 4), **Game-Build 27264375** (Patch vom 10.12.2026) → Mod **v1.1.7**. Die ältere **v1.0.0** war für den Build 25930144 vor Content Update 4 und funktioniert seit Content Update 4 **nicht mehr**; **v0.8.5** (Build 24991330) ist ebenfalls veraltet (deprecated). Immer die neueste Version aus den [Releases](https://github.com/muhzn1991/GlobalRescue-MP/releases) verwenden.
 
 ## Verbindung
 
@@ -56,7 +56,7 @@ StartDepartments = Rescue,Police
 
 **Global Rescue Multiplayer (GR-MP)** is a cooperative multiplayer mod for *Global Rescue*. Two players share one world — build together, run missions, manage the station. One player **hosts**, the other **joins** as a client; the host is authoritative for missions and money so both sides stay in sync.
 
-**Install:** download the release zip and unzip it into the game directory (where the game executable lives), then launch the game — done. **BepInEx is bundled in the zip** (5.4.23), no separate install needed. Both players must run the **exact same mod version**. Requires the **current game update, Content Update 4 (build 27228721)** → mod **v1.1.6**; the older **v1.0.0** was for build 25930144 before Content Update 4 and no longer works since Content Update 4; **v0.8.5** (build 24991330) is deprecated as well. Always use the latest [release](https://github.com/muhzn1991/GlobalRescue-MP/releases).
+**Install:** download the release zip and unzip it into the game directory (where the game executable lives), then launch the game — done. **BepInEx is bundled in the zip** (5.4.23), no separate install needed. Both players must run the **exact same mod version**. Requires the **current game update, Content Update 4 (build 27264375, patch of 2026-12-10)** → mod **v1.1.7**; the older **v1.0.0** was for build 25930144 before Content Update 4 and no longer works since Content Update 4; **v0.8.5** (build 24991330) is deprecated as well. Always use the latest [release](https://github.com/muhzn1991/GlobalRescue-MP/releases).
 
 **More station types from the start (optional):** the **host** can unlock extra department types for free at session start. BepInEx only writes `BepInEx/config/globalmp.spectator.cfg` on the **first launch with the mod installed**, so install the mod, start the game once and quit, then edit it: in section `[Gr27]`, set `StartDepartments` to a comma list of `Police`, `Swat`, `FireDepartment`, `Rescue` (e.g. `StartDepartments = Rescue,Police`; empty = none). It applies to **both** players, and each unlock also raises the base limit by **+1**.
 
