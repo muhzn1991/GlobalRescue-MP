@@ -5,7 +5,7 @@ Neueste Version zuerst.
 
 ## 1.1.8 — 2026-12-13
 
-- **Neue Nexus-Fassung ohne eingebautes Update:** `GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip` (hier im Release und auf Nexus Mods). Ihre Mod-DLL enthält keine Update-Funktion: kein Update-Hinweis im Hauptmenü, kein Update-Knopf in der Lobby, keine Internet-Abfrage. Neue Versionen installierst du mit ihr von Hand. Läuft beim Host eine andere Version, wirst du gebeten, dieselbe Version von Hand zu installieren.
+- **Neue Nexus-Fassung ohne eingebautes Update:** `GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip` (nur auf Nexus Mods). Ihre Mod-DLL enthält keine Update-Funktion: kein Update-Hinweis im Hauptmenü, kein Update-Knopf in der Lobby, keine Internet-Abfrage. Neue Versionen installierst du mit ihr von Hand. Läuft beim Host eine andere Version, wirst du gebeten, dieselbe Version von Hand zu installieren.
 - **Normale Fassung unverändert:** `GR-MP-v1.1.8-windows.zip` / `-linux.zip` behalten das eingebaute Update.
 - **Gleiche Version, gleicher Mod-Abgleich:** Beide Fassungen haben dieselbe Mod-Version und dieselbe Protokoll-Version; der Mod-Abgleich in der Lobby vergleicht nur die Version und behandelt sie deshalb gleich.
 - **Spiel-Build 27320811:** Die Mod ist an das Spiel-Update vom 12.12.2026 angepasst. Am Spiel ändert sich dadurch nichts.
@@ -13,7 +13,7 @@ Neueste Version zuerst.
 
 ### English
 
-- **New Nexus edition without the built-in updater:** `GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip` (in this release and on Nexus Mods). Its mod DLL has no update function: no update notice in the main menu, no update button in the lobby, no internet check. With it you install new versions by hand. If the host runs another version, you are asked to install the same version by hand.
+- **New Nexus edition without the built-in updater:** `GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip` (only on Nexus Mods). Its mod DLL has no update function: no update notice in the main menu, no update button in the lobby, no internet check. With it you install new versions by hand. If the host runs another version, you are asked to install the same version by hand.
 - **Regular edition unchanged:** `GR-MP-v1.1.8-windows.zip` / `-linux.zip` keep the built-in updater.
 - **Same version, same mod check:** both editions have the same mod version and protocol version; the lobby mod check compares only the version and so treats them alike.
 - **Game build 27320811:** The mod is adapted to the game update of 2026-12-12. Nothing changes in the game.
