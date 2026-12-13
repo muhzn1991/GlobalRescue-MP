@@ -3,6 +3,22 @@
 Alle nennenswerten Änderungen an Global Rescue Multiplayer (GR-MP) werden hier festgehalten.
 Neueste Version zuerst.
 
+## 1.1.8 — 2026-12-13
+
+- **Nexus-Version ohne eingebautes Update:** Neben den GitHub-Zips gibt es eine Nexus-Fassung (`GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip`). Ihre Mod-DLL enthält keine Update-Funktion: kein Update-Hinweis im Hauptmenü, kein Update-Knopf in der Lobby, keine Internet-Abfrage. Neue Versionen installierst du dort von Hand. Läuft beim Host eine andere Version, wirst du gebeten, dieselbe Version von Hand zu installieren.
+- **GitHub-Version unverändert:** Die Zips hier im Release behalten das eingebaute Update.
+- **Beide Fassungen spielen zusammen:** Host und Gast können GitHub- und Nexus-Fassung derselben Version mischen (gleiche Mod-Version, gleiche Protokoll-Version; der Mod-Abgleich vergleicht nur die Version).
+- **Spiel-Build 27320811:** Die Mod ist an das Spiel-Update vom 12.12.2026 angepasst. Am Spiel ändert sich dadurch nichts.
+- Protokoll-Version 11, **beide Spieler sollten dieselbe Mod-Version (1.1.8) verwenden.** Spielstände und Einstellungen bleiben erhalten.
+
+### English
+
+- **Nexus version without the built-in updater:** Besides the GitHub zips there is a Nexus edition (`GR-MP-v1.1.8-nexus-windows.zip` / `-nexus-linux.zip`). Its mod DLL has no update function: no update notice in the main menu, no update button in the lobby, no internet check. You install new versions there by hand. If the host runs another version, you are asked to install the same version by hand.
+- **GitHub version unchanged:** The zips in this release keep the built-in updater.
+- **Both editions play together:** host and guest can mix the GitHub and Nexus editions of the same version (same mod version, same protocol version; the mod check compares only the version).
+- **Game build 27320811:** The mod is adapted to the game update of 2026-12-12. Nothing changes in the game.
+- Protocol version 11, **both players should run the same mod version (1.1.8).** Saves and settings are kept.
+
 ## 1.1.7 — 2026-12-11
 
 - **Gleiche Einsätze bei Host und Gast:** Der Gast würfelt keine eigenen Zusatzaufgaben (z. B. „Feuer löschen“) und keine eigenen 2x/3x-Multiplikatoren mehr; er übernimmt beides vom Host. Aufgaben und Verletztenzahl sind damit auf beiden Seiten gleich.
